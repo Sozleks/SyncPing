@@ -1,4 +1,4 @@
 package ru.sozleks.syncping.entity.dto;
 
-public class OrderDTO {
+public class OrderCreateRequest {
 }
